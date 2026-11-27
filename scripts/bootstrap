@@ -25,8 +25,7 @@ die()     { echo -e "${RED}✗${NC} $1" >&2; exit 1; }
 dry()     { echo -e "${YELLOW}⚠${NC} ${BLUE}[dry-run]${NC} would: $1"; }
 
 usage() {
-    cat <<'EOF'
-bootstrap - First-run setup on a fresh macOS
+    printf '%s\n' 'bootstrap - First-run setup on a fresh macOS
 
 Usage:
   ./scripts/bootstrap [options] [git-url]
@@ -40,8 +39,7 @@ Options:
   -h, --help       Show this help.
 
 URL resolution: positional arg -> $DOTFILES_REPO -> `git remote` of an existing
-clone. The HTTPS -> SSH switch is derived from this URL (no hardcoded path).
-EOF
+clone. The HTTPS -> SSH switch is derived from this URL (no hardcoded path).'
 }
 
 # -----------------------------------------------------------------------------
