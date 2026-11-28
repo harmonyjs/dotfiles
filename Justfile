@@ -79,6 +79,10 @@ test-delegation-guard:
     python3 .claude/hooks/delegation-guard.test.py
     python3 scripts/tests/delegation-guard-stats.test.py
 
+# Ask the real judge about the recorded delegation-guard cases (spends Codex quota)
+eval-delegation-guard runs="3":
+    python3 .claude/hooks/delegation-guard.eval.py {{runs}}
+
 # Open the delegation-guard stats dashboard
 delegation-stats:
     python3 scripts/delegation-guard-stats.py
